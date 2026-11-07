@@ -1,0 +1,19 @@
+.github/workflows/generate-viz.yml
+  s_ec7511e73072a9::t_b457b29c71c57a 76-88,90
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f69aa6de71ca8a7dff5c89c2007f3cdcf7ecb662",
+  "prompts": {},
+  "sessions": {
+    "s_ec7511e73072a9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_ec7511e73072a9",
+        "model": "unknown"
+      },
+      "human_author": "Graham Brooks <graham@grahambrooks.com>"
+    }
+  }
+}
